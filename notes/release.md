@@ -47,4 +47,4 @@
 - Logs for a bug report: the installer's "Собрать журналы" (/collectto:<folder> in tests). On the player's
   game 2026-12-23: 0.7 s, 8 files, 329 KB; the Windows name in paths is masked, but the player's name in
   the game (spoken in the skirmish list) stays in the mod log.
-  A post about the mod comes later (the player's wish).
+  The post in Russian: Пост.txt in the project folder (local, 2026-12-23).

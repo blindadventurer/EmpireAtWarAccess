@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The accessible mod launcher: a plain Windows Forms window that screen readers read by themselves.
+       build.ps1 -Launcher publishes it with the .NET runtime inside, so players install nothing. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>EawLauncher</AssemblyName>
+    <RootNamespace>EawLauncher</RootNamespace>
+    <Version>0.1.0</Version>
+    <Product>Empire at War Access</Product>
+    <Company>EmpireAtWarAccess contributors</Company>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <!-- no build paths of this computer in the published exe -->
+    <DebugType>none</DebugType>
+    <PathMap>$(MSBuildProjectDirectory)=EawLauncher</PathMap>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- our curated list: categories and notes (tools/make_modlist.py writes the Russian file) -->
+    <None Update="catalog.json;catalog_en.json" CopyToOutputDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <!-- speech through the screen reader, the same Prism build as the access mod -->
+    <None Include="..\..\lib\prism\prism.dll" Link="prism.dll" CopyToOutputDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <Compile Remove="obj\**" />
+  </ItemGroup>
+</Project>

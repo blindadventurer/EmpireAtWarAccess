@@ -1,0 +1,1098 @@
+[
+{
+"id": "1548018187",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Неофициальный патч для «Сил коррупции», с открытым кодом на GitHub. Около 590 исправлений игровых, звуковых и текстовых ошибок; возвращены потерянные реплики героев и юнитов; с версии 2.3 в него входят классические кампании Империи и Повстанцев и галактические завоевания Empire at War (через меню Galactic Conquest). Лучший первый мод.",
+"needs": "",
+"title": "Unofficial Forces of Corruption Patch (UFCP)",
+"size_gb": 0.4
+},
+{
+"id": "3117300873",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Классические кампании Империи и Повстанцев и восемь галактических завоеваний оригинальной Empire at War внутри «Сил коррупции». С августа 2026 года (версия патча 2.3) входит в неофициальный патч выше, поэтому отдельно он нужен, только если играть без патча.",
+"needs": "",
+"title": "EAW Campaigns & Conquests to FOC Conversion",
+"size_gb": 0.1
+},
+{
+"id": "1986042081",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Forces of Corruption Evolved, версия для обычной игры.",
+"needs": "",
+"title": "Forces of Corruption Evolved Vanilla",
+"size_gb": 1.2
+},
+{
+"id": "3104461401",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Новые юниты для обычной игры без смены эпохи.",
+"needs": "",
+"title": "z3r0x's FoC Addon v3.5.2",
+"size_gb": 0.9
+},
+{
+"id": "1235783994",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Phoenix Rising: расширенная обычная игра.",
+"needs": "",
+"title": "Phoenix Rising v2.0",
+"size_gb": 3.3
+},
+{
+"id": "1156943126",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Ultimate Galactic Conquest: расширенное галактическое завоевание, без Консорциума Занна.",
+"needs": "",
+"title": "Ultimate Galactic Conquest Custom Edition (UGC CE) - No Consortium and More !",
+"size_gb": 2.1
+},
+{
+"id": "1968507491",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Ultimate Empire at War: расширенная обычная игра.",
+"needs": "",
+"title": "Ultimate Empire at War 4.0.65",
+"size_gb": 0.2
+},
+{
+"id": "3625505332",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Голограммы советников на карте галактического завоевания: советник говорит и появляется, как задумывали разработчики.",
+"needs": "",
+"title": "Galactic Conquest Advisor Holograms",
+"size_gb": 0.0
+},
+{
+"id": "3694230990",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Vanilla+ No Corruption: противник честно не видит сквозь туман войны, Мара Джейд и Кайл Катарн доступны для постройки, коррупция только через захват планет.",
+"needs": "",
+"title": "Vanilla+ No Corruption",
+"size_gb": 0.0
+},
+{
+"id": "3726924005",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Сабмод для Ultimate Galactic Conquest: переделанная кампания «The Galaxy Awaits».",
+"needs": "Ultimate Galactic Conquest",
+"title": "Ultimate Galactic Conquest (Submod)",
+"size_gb": 2.2
+},
+{
+"id": "3819157144",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Galactic Active Pause: клавиша Pause ставит галактическую карту на паузу, и на паузе можно отдавать приказы: двигать флоты, ставить постройку, переводить войска с орбиты на планету. Пока пауза, ничего не движется. Работает и с большими модами. Для слепого игрока это может быть очень удобно.",
+"needs": "",
+"title": "Galactic Active Pause",
+"size_gb": 0.0
+},
+{
+"id": "3820492296",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "FoC Refined: удобства и лёгкая перебалансировка обычной игры, в первую очередь галактического завоевания. Совсем новый, часть изменений автор ещё не проверил.",
+"needs": "",
+"title": "FoC Refined",
+"size_gb": 0.0
+},
+{
+"id": "3687517287",
+"category": "Улучшения обычной игры и классические кампании",
+"note": "Четыре новых героя для обычной игры и имена кораблей Консорциума.",
+"needs": "Unofficial Forces of Corruption Patch",
+"title": "Additional Heroes for FoC (UFCP)",
+"size_gb": 0.0
+},
+{
+"id": "3800822158",
+"category": "Русский перевод",
+"note": "Русский перевод Thrawn's Revenge.",
+"needs": "Thrawn's Revenge",
+"title": "Russian Thrawn's Revenge",
+"size_gb": 0.0
+},
+{
+"id": "3782280625",
+"category": "Русский перевод",
+"note": "Русский перевод Fall of the Republic 1.5.",
+"needs": "Fall of the Republic",
+"title": "Russian Fall of the Republic 1.5",
+"size_gb": 0.0
+},
+{
+"id": "3713042098",
+"category": "Русский перевод",
+"note": "Русский перевод Remake 5.0.",
+"needs": "Remake 5.0",
+"title": "Empire at War: Remake 5.0 RUS",
+"size_gb": 0.0
+},
+{
+"id": "3147291174",
+"category": "Русский перевод",
+"note": "Русификатор Remake 4.0 вместе с Clone Wars Holdouts.",
+"needs": "Remake 4.0 и Clone Wars Holdouts",
+"title": "Русификатор на Empire at War Remake: 4.0 + Clone Wars Holdout Factions",
+"size_gb": 0.0
+},
+{
+"id": "2156720656",
+"category": "Русский перевод",
+"note": "Русификатор Awakening of the Rebellion 2.11.9.",
+"needs": "Awakening of the Rebellion",
+"title": "Русификатор Awakening of the Rebellion 2.11.9",
+"size_gb": 0.0
+},
+{
+"id": "3410986268",
+"category": "Русский перевод",
+"note": "Русификатор Awakening of the Clone Wars 1.2.1.",
+"needs": "Awakening of the Clone Wars",
+"title": "Русификатор Awakening of the Clone Wars 1.2.1",
+"size_gb": 0.1
+},
+{
+"id": "3790323532",
+"category": "Русский перевод",
+"note": "Русификатор Stargate: Pegasus Chronicles.",
+"needs": "Stargate - Empire at War: Pegasus Chronicles",
+"title": "Руссификатор Stargate pegasus chronicle",
+"size_gb": 0.0
+},
+{
+"id": "1125552931",
+"category": "Русский перевод",
+"note": "Absolute Corruption Mod 2.4: отдельный мод на русском языке.",
+"needs": "",
+"title": "Absolute Corruption Mod 2.4 [RUSSIAN]",
+"size_gb": 1.1
+},
+{
+"id": "1125571106",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Эпоха после битвы при Эндоре, девять фракций. Самый активный мод, обновляется каждый месяц.",
+"needs": "",
+"title": "EaWX: Thrawn's Revenge 3.5.1 (Updated Feb 6th 2026)",
+"size_gb": 26.7
+},
+{
+"id": "1976399102",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Войны клонов, от той же команды, что Thrawn's Revenge.",
+"needs": "",
+"title": "Empire at War Expanded: Fall of the Republic 1.5 (Updated July 26th)",
+"size_gb": 20.5
+},
+{
+"id": "1129810972",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Войны клонов, другая команда.",
+"needs": "",
+"title": "Republic at War",
+"size_gb": 15.9
+},
+{
+"id": "3689306867",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Remake 5.0, новая официальная версия: переработка оригинальной Империи и Повстанцев. По словам автора, это тестовая и, вероятно, последняя версия: разработчик остался один, часть содержимого не доделана. Звук: тысячи новых звуков, реплик и музыки.",
+"needs": "",
+"title": "Empire at War: Remake 5.0 – [OFFICIAL]",
+"size_gb": 35.5
+},
+{
+"id": "1770851727",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Remake 4.0, прежняя стабильная версия, больше не обновляется. В описании: переработка звука, почти 9000 новых файлов эффектов, озвучки и музыки. Автор советует играть с её сабмодами.",
+"needs": "",
+"title": "Empire at War: Remake 4.0 – [OFFICIAL]",
+"size_gb": 22.2
+},
+{
+"id": "2894927178",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Remake 3.5 Revisited: быстрые космические кампании Remake 3.5 с юнитами и картами 4.0, семь кампаний.",
+"needs": "",
+"title": "Empire at War Remake 3.5 Revisited",
+"size_gb": 31.4
+},
+{
+"id": "3372762649",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Remake Reforged: отдельная ветка Remake с улучшенным противником, песочницами и сценариями.",
+"needs": "",
+"title": "Empire at War: Remake Reforged",
+"size_gb": 32.0
+},
+{
+"id": "1397421866",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Awakening of the Rebellion: время до «Новой надежды». Больше не обновляется, но стабилен.",
+"needs": "",
+"title": "Awakening of the Rebellion 2.11.9: Jump To Hyperspace",
+"size_gb": 20.8
+},
+{
+"id": "3387971722",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Awakening of the Clone Wars: Войны клонов от авторов Awakening of the Rebellion.",
+"needs": "",
+"title": "Awakening of the Clone Wars",
+"size_gb": 22.8
+},
+{
+"id": "3417277973",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Revan's Revenge: эпоха Старой Республики, ранняя версия от команды Thrawn's Revenge.",
+"needs": "",
+"title": "Empire at War Expanded: Revan's Revenge 0.5",
+"size_gb": 15.2
+},
+{
+"id": "1463042552",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Age of Legends: Total Immersion.",
+"needs": "",
+"title": "Age of Legends v1.341: TOTAL IMMERSION",
+"size_gb": 16.9
+},
+{
+"id": "1780988753",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Rise of the Mandalorians: Старая Республика, Империя ситхов и кланы мандалорцев.",
+"needs": "",
+"title": "Rise of the Mandalorians: Definitive Edition",
+"size_gb": 5.4
+},
+{
+"id": "3305447985",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Old Republic at War: Revamped, бета-версия, эпоха Старой Республики.",
+"needs": "",
+"title": "Old Republic at War: Revamped (Beta Release v1.2)",
+"size_gb": 17.2
+},
+{
+"id": "1130150761",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Old Republic at War, классическая версия.",
+"needs": "",
+"title": "Old Republic at War (Classic)",
+"size_gb": 2.9
+},
+{
+"id": "1125764259",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Star Wars Battlefront Commander.",
+"needs": "",
+"title": "Star Wars Battlefront Commander 1.05v2",
+"size_gb": 17.6
+},
+{
+"id": "1241979729",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Alliance Rebellion, переделка для «Сил коррупции».",
+"needs": "",
+"title": "Star Wars Alliance Rebellion (AR) FOC Remake",
+"size_gb": 27.2
+},
+{
+"id": "1173542306",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Secrets of a Fallen Empire.",
+"needs": "",
+"title": "Secrets Of A Fallen Empire",
+"size_gb": 3.2
+},
+{
+"id": "1126673817",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "The Clone Wars 4.0: Войны клонов, больше не обновляется.",
+"needs": "",
+"title": "The Clone Wars - 4.0 [NOT UPDATED ANYMORE]",
+"size_gb": 2.9
+},
+{
+"id": "3757081992",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "Embers of Rebellion: новый мод о юном Альянсе повстанцев и Империи.",
+"needs": "",
+"title": "Embers of Rebellion",
+"size_gb": 3.3
+},
+{
+"id": "3707409918",
+"category": "Большие моды: новые эпохи, фракции, юниты",
+"note": "R3D2 Forces of Corruption: The Clone Wars, версия 0.5: Войны клонов с переработанной графикой.",
+"needs": "",
+"title": "R3D2 Forces of Corruption: The Clone Wars",
+"size_gb": 2.6
+},
+{
+"id": "2083545253",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Пробивание щитов, для Thrawn's Revenge и Fall of the Republic.",
+"needs": "Thrawn's Revenge или Fall of the Republic",
+"title": "EaWX: Shield Penetration Submod for Thrawn's Revenge & Fall of the Republic X.2",
+"size_gb": 0.0
+},
+{
+"id": "2187062678",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Новая музыка (RESCORED) для Thrawn's Revenge.",
+"needs": "Thrawn's Revenge",
+"title": "Thrawn's Revenge RESCORED Submod (updated with 3.5)",
+"size_gb": 2.9
+},
+{
+"id": "2519685204",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Огромные карты галактического завоевания для Thrawn's Revenge.",
+"needs": "Thrawn's Revenge",
+"title": "EaWX: TR 3.5 - Gigantic GC Mappack Submod (Updated November 21st)",
+"size_gb": 0.2
+},
+{
+"id": "2788173800",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Обломки и тела остаются на поле боя, Thrawn's Revenge.",
+"needs": "Thrawn's Revenge",
+"title": "Thrawn's Revenge 3.5.1 Wreckage & Bodies Stay Mod V1.1",
+"size_gb": 0.0
+},
+{
+"id": "2818259533",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "No Cruiser Left Behind для Thrawn's Revenge.",
+"needs": "Thrawn's Revenge",
+"title": "No Cruiser Left Behind - Thrawn's Revenge 3.5 Submod",
+"size_gb": 0.1
+},
+{
+"id": "2924019945",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Thrawn's Revenge Unleashed.",
+"needs": "Thrawn's Revenge",
+"title": "Empire At War Expanded: Thrawns Revenge Unleashed",
+"size_gb": 18.9
+},
+{
+"id": "3447786229",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Rise of the Empire.",
+"needs": "Thrawn's Revenge",
+"title": "Rise of the Empire Submod [v1.0.11]",
+"size_gb": 9.5
+},
+{
+"id": "2186809255",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Новая музыка (RESCORED) для Fall of the Republic.",
+"needs": "Fall of the Republic",
+"title": "Fall of the Republic RESCORED Submod (1.5 Updated)",
+"size_gb": 1.2
+},
+{
+"id": "3552341259",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Clone Wars Unchained, крупный сабмод для Fall of the Republic.",
+"needs": "Fall of the Republic",
+"title": "Clone Wars Unchained [Fall of the Republic 1.5 Submod]",
+"size_gb": 1.7
+},
+{
+"id": "2544515545",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Огромные карты галактического завоевания для Fall of the Republic.",
+"needs": "Fall of the Republic",
+"title": "EaWX: FotR 1.5 - Gigantic GC Mappack Submod (Updated November 1st)",
+"size_gb": 0.1
+},
+{
+"id": "2999856791",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Limitless Heroes: больше героев, Fall of the Republic.",
+"needs": "Fall of the Republic",
+"title": "[FotR 1.5]: Limitless Heroes - Fall of the Republic Submod",
+"size_gb": 0.0
+},
+{
+"id": "2792708794",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Heroes Respawn: герои возрождаются, Fall of the Republic.",
+"needs": "Fall of the Republic",
+"title": "[FotR 1.5]: Heroes Respawn - Fall of the Republic Submod",
+"size_gb": 0.0
+},
+{
+"id": "2783933725",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Обломки и тела остаются на поле боя, Fall of the Republic.",
+"needs": "Fall of the Republic",
+"title": "Bodies & Wrekage Stay Mod: Fall of the Republic",
+"size_gb": 0.0
+},
+{
+"id": "3437900001",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Оригинальные голоса боевых дроидов для Fall of the Republic.",
+"needs": "Fall of the Republic",
+"title": "Original Battle Droid Voices for FotR",
+"size_gb": 0.1
+},
+{
+"id": "1301047166",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Сабмод Nojembre для Republic at War.",
+"needs": "Republic at War",
+"title": "Nojembre's Republic at War Submod",
+"size_gb": 5.8
+},
+{
+"id": "2794270450",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Clone Wars Holdout Factions: главный сабмод Remake 4.0, его советует сам автор Remake.",
+"needs": "Remake 4.0",
+"title": "Empire at War Remake: Clone Wars Holdout Factions Submod",
+"size_gb": 6.6
+},
+{
+"id": "2100796838",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Overhaul для Remake.",
+"needs": "Remake 4.0",
+"title": "Submod: Empire at War Remake - Overhaul",
+"size_gb": 0.7
+},
+{
+"id": "2775678958",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Easy Empire для Remake 4.0.9.",
+"needs": "Remake 4.0",
+"title": "Empire at War: Remake 4.0.9 – Submod: Easy Empire (GC & Skirmish)",
+"size_gb": 0.5
+},
+{
+"id": "3272068410",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Dark Times 2.0.5 для Awakening of the Rebellion.",
+"needs": "Awakening of the Rebellion",
+"title": "Dark Times Aotr Submod 2.0.5",
+"size_gb": 16.9
+},
+{
+"id": "3664004146",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Enhanced Conflict для Awakening of the Rebellion.",
+"needs": "Awakening of the Rebellion",
+"title": "Enhanced Conflict AOTR",
+"size_gb": 0.5
+},
+{
+"id": "2630772504",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Дополнение Rise of Caedus для Age of Legends.",
+"needs": "Age of Legends",
+"title": "Age of Legends: Rise of Caedus Expansion Pack [AoL v1.341]",
+"size_gb": 0.3
+},
+{
+"id": "3806968867",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Играбельные мандалорцы для Thrawn's Revenge: свои космические и наземные войска. Работает только с обычной Steam-версией игры.",
+"needs": "Thrawn's Revenge",
+"title": "Mandalore Unleashed - Playable Mandalorians for EaWX Thrawn's Revenge",
+"size_gb": 0.6
+},
+{
+"id": "3711433343",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Project Proteus: играбельные малые фракции и полководцы для Thrawn's Revenge, для тех, кто прошёл всех основных.",
+"needs": "Thrawn's Revenge",
+"title": "Project Proteus (EaWX Submod | TR 3.5)",
+"size_gb": 1.7
+},
+{
+"id": "3711566915",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Proteus Megamap: огромная карта для Project Proteus.",
+"needs": "Thrawn's Revenge и Project Proteus",
+"title": "Project Proteus: Proteus Megamap",
+"size_gb": 0.0
+},
+{
+"id": "3749044347",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Project Proteus Enhanced: улучшения для Project Proteus.",
+"needs": "Thrawn's Revenge и Project Proteus",
+"title": "Project Proteus Enhanced",
+"size_gb": 0.0
+},
+{
+"id": "3633907170",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Extended Proteus: играбельные йеветы и другие фракции.",
+"needs": "Thrawn's Revenge",
+"title": "EaWX: Thrawn’s Revenge (3.5) - Extended Proteus: Playable Yevethans Submod",
+"size_gb": 0.1
+},
+{
+"id": "3680129034",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Ultimate Empire: расширенный состав войск Империи, до 500 единиц в космосе.",
+"needs": "Thrawn's Revenge",
+"title": "Ultimate Empire: Thrawn's Revenge 3.5.1",
+"size_gb": 0.4
+},
+{
+"id": "3703628449",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "New Imperial Rebellion: расширенная Новая Республика, до 500 единиц в космосе.",
+"needs": "Thrawn's Revenge",
+"title": "New Imperial Rebellion: Thrawn's Revenge 3.5.1",
+"size_gb": 0.2
+},
+{
+"id": "3643661236",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "The Art of War: крупный сабмод, есть русский язык.",
+"needs": "Thrawn's Revenge",
+"title": "Thrawn's Revenge 3.5.1: The Art of War (EAWX Submod)",
+"size_gb": 2.0
+},
+{
+"id": "3808181177",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Zaarin's Revenge: история гранд-адмирала Заарина.",
+"needs": "Thrawn's Revenge",
+"title": "Zaarin's Revenge (Thrawn's Revenge 3.5 Submod)",
+"size_gb": 0.1
+},
+{
+"id": "3844236796",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "The Second Clone Wars: возвращение армии клонов, для огромной карты GGC.",
+"needs": "Thrawn's Revenge и Gigantic GC Mappack",
+"title": "The Second Clone Wars (GGC) (TR 3.5)",
+"size_gb": 1.6
+},
+{
+"id": "3838619290",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Kamino Commando's Reborn: имперские коммандос, для огромной карты GGC.",
+"needs": "Thrawn's Revenge и Gigantic GC Mappack",
+"title": "Kamino Commando's Reborn - GGC Edition",
+"size_gb": 0.1
+},
+{
+"id": "3747985857",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "THE SUBMODS 0.4: сборник изменений.",
+"needs": "Thrawn's Revenge",
+"title": "THE SUBMODS 0.4 for EaWX: Thrawn's Revenge 3.5.1",
+"size_gb": 0.0
+},
+{
+"id": "3803967503",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Thrawn's Legacy: новые звёздные разрушители.",
+"needs": "Thrawn's Revenge",
+"title": "Thrawn's Legacy",
+"size_gb": 0.2
+},
+{
+"id": "3771745257",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Захваченные наземные постройки дают войска, которые остаются у вас.",
+"needs": "Thrawn's Revenge",
+"title": "Keep Captured Ground Units | Thrawn's Revenge 3.5",
+"size_gb": 0.0
+},
+{
+"id": "3758628991",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Абордаж по выбранной цели, а не по ближайшему кораблю.",
+"needs": "Thrawn's Revenge",
+"title": "Targeted Boarding for Thrawn's Revenge 3.5",
+"size_gb": 0.0
+},
+{
+"id": "3643055243",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Герои не исчезают сами по себе.",
+"needs": "Thrawn's Revenge",
+"title": "Thrawn's Revenge 3.5 No Hero Despawn",
+"size_gb": 0.0
+},
+{
+"id": "3826850657",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Без ограничения числа торговых портов.",
+"needs": "Thrawn's Revenge",
+"title": "Thrawn's Revenge: Unlimited Trade Ports Sub-mod (3.5)",
+"size_gb": 0.0
+},
+{
+"id": "3761416382",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Патч совместимости No Cruiser Left Behind и Project Proteus.",
+"needs": "Thrawn's Revenge",
+"title": "The Great NCLB/Project Proteus Compatibility Patch (TR 3.5)",
+"size_gb": 0.1
+},
+{
+"id": "3843264134",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Патч совместимости огромной карты GGC, No Cruiser Left Behind и Project Proteus.",
+"needs": "Thrawn's Revenge",
+"title": "EaWX: Gigantic GC Compatibility Patch | No Cruiser Left Behind & Project Proteus",
+"size_gb": 0.1
+},
+{
+"id": "3617084974",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Fall of the Republic Enhanced 2.0.2.",
+"needs": "Fall of the Republic",
+"title": "(Update Delayed)Fall of the Republic Enhanced 2.0.2 [FotR 1.5 Submod]",
+"size_gb": 0.1
+},
+{
+"id": "3636075497",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "The Droid Wars: новые юниты Республики и сепаратистов.",
+"needs": "Fall of the Republic",
+"title": "FOTR The Droid Wars",
+"size_gb": 1.4
+},
+{
+"id": "3739370019",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "The Emperor's Emissary: расширение Дарта Вейдера, его корабль и эскадрилья.",
+"needs": "Fall of the Republic",
+"title": "The Emperor's Emissary (Vader Expansion) - FOTR Submod",
+"size_gb": 0.0
+},
+{
+"id": "3608778245",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Figureheads of the Future: десять новых героев, в основном для Республики.",
+"needs": "Fall of the Republic",
+"title": "Figureheads of the Future (EaWX Submod | FotR 1.5)",
+"size_gb": 0.1
+},
+{
+"id": "3609536120",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Патч совместимости Figureheads of the Future и Limitless Heroes.",
+"needs": "Fall of the Republic",
+"title": "Figureheads of the Future Limitless Heroes Compatability Patch (EaWX Submod | FotR 1.5)",
+"size_gb": 0.0
+},
+{
+"id": "3637585143",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Огромная карта на 270 планет с разной скоростью гиперпространственных путей.",
+"needs": "Fall of the Republic",
+"title": "Giant Tactical Map [1.5 Fall of the Republic Submod]",
+"size_gb": 0.0
+},
+{
+"id": "3631999987",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Та же огромная карта на 270 планет для Clone Wars Unchained.",
+"needs": "Fall of the Republic и Clone Wars Unchained",
+"title": "Giant Tactical Map for Clone Wars Unchained",
+"size_gb": 0.0
+},
+{
+"id": "3842789453",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Dog of War: по фанфику Dog of War: Clone Wars.",
+"needs": "Fall of the Republic",
+"title": "Dog of War: A Fall of the Republic Unofficial Submod",
+"size_gb": 0.2
+},
+{
+"id": "3701710765",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Extra Clones: больше войск клонов.",
+"needs": "Awakening of the Clone Wars",
+"title": "AOTCW SubMod Extra Clones (v.1.09)",
+"size_gb": 4.5
+},
+{
+"id": "3734512296",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Jedi With A Gun! Overhaul: новые юниты и переработки.",
+"needs": "Awakening of the Clone Wars",
+"title": "AOTCW: Jedi With A Gun! Overhaul V2.0",
+"size_gb": 0.7
+},
+{
+"id": "3682003695",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Галактическое завоевание по сети для Awakening of the Clone Wars.",
+"needs": "Awakening of the Clone Wars",
+"title": "AotCW - Multiplayer Galactic Conquest",
+"size_gb": 0.0
+},
+{
+"id": "3684029107",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Большие карты для сетевого завоевания Awakening of the Clone Wars.",
+"needs": "Awakening of the Clone Wars",
+"title": "AotCW MPGC - Grand Campaign Maps",
+"size_gb": 0.0
+},
+{
+"id": "3650192883",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Галактическое завоевание по сети для Awakening of the Rebellion.",
+"needs": "Awakening of the Rebellion",
+"title": "AotR - Multiplayer Galactic Conquest",
+"size_gb": 0.1
+},
+{
+"id": "3661171433",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Awakening of the Independencies: играбельные хапанцы, Заарин, хатты, CSA и пираты.",
+"needs": "Awakening of the Rebellion",
+"title": "AOTRI2.3",
+"size_gb": 1.4
+},
+{
+"id": "3781459486",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Исправления и правки для сабмода Dark Times.",
+"needs": "Awakening of the Rebellion и Dark Times",
+"title": "AOTR - Dark Times - Fixes, Edits, and Adjustments",
+"size_gb": 0.1
+},
+{
+"id": "3690009359",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Crimson Twilight: сабмод для Clone Wars Holdouts.",
+"needs": "Remake 4.0 и Clone Wars Holdouts",
+"title": "Crimson Twilight 1.0 Heirs of Darkness",
+"size_gb": 3.5
+},
+{
+"id": "3591369465",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Remake REDUX Overhaul: новые механики и фракции для Remake и Clone Wars Holdouts.",
+"needs": "Remake 4.0 и Clone Wars Holdouts",
+"title": "EAW Remake + CWH: Remake REDUX Overhaul",
+"size_gb": 0.8
+},
+{
+"id": "3553154402",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Galaxy in Conflict: переработка наземных боёв, его советует автор Remake.",
+"needs": "Remake 4.0 и Clone Wars Holdouts",
+"title": "Galaxy in Conflict - Remake 4.0 Ground Overhaul Submod",
+"size_gb": 0.5
+},
+{
+"id": "3229239424",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "French Fried Taters: переработка космических боёв.",
+"needs": "Remake 4.0 и Clone Wars Holdouts",
+"title": "French Fried Taters EAW Remake + CW Holdouts SubMod (WIP)",
+"size_gb": 7.6
+},
+{
+"id": "3708353107",
+"category": "Сабмоды: дополнения к большим модам",
+"note": "Executor Restored: настоящее вооружение «Палача» для Remake 5.0.",
+"needs": "Remake 5.0",
+"title": "Empire at War Remake 5.0: Submod - Executor Restored",
+"size_gb": 0.0
+},
+{
+"id": "1126880602",
+"category": "Другие вселенные",
+"note": "Звёздные врата: Pegasus Chronicles. Полная переделка: все фракции заменены фракциями «Звёздных врат».",
+"needs": "",
+"title": "Stargate - Empire at War: Pegasus Chronicles",
+"size_gb": 12.1
+},
+{
+"id": "1145741406",
+"category": "Другие вселенные",
+"note": "Pegasus Chronicles, открытая бета: более новая версия того же мода.",
+"needs": "",
+"title": "Stargate - Empire at War: Pegasus Chronicles [Open Beta]",
+"size_gb": 13.6
+},
+{
+"id": "3654918254",
+"category": "Другие вселенные",
+"note": "Stargate Horizon: большая переработка Pegasus Chronicles.",
+"needs": "",
+"title": "Stargate Horizon - Pegasus Chronicles - 1.3.1",
+"size_gb": 13.9
+},
+{
+"id": "3356947716",
+"category": "Другие вселенные",
+"note": "Ikaros: сабмод для Pegasus Chronicles.",
+"needs": "Pegasus Chronicles, открытая бета",
+"title": "Stargate The Pegasus Chronicles: Ikaros",
+"size_gb": 0.6
+},
+{
+"id": "1886416517",
+"category": "Другие вселенные",
+"note": "Halo: Humanity's Retaliation. Война UNSC и Ковенанта, в активной разработке.",
+"needs": "",
+"title": "Humanity's Retaliation 0.4a",
+"size_gb": 9.6
+},
+{
+"id": "3460641869",
+"category": "Другие вселенные",
+"note": "Halo: Humanity's Retaliation, экспериментальная ветка с новинками.",
+"needs": "",
+"title": "Humanity's Retaliation Experimental Branch",
+"size_gb": 9.8
+},
+{
+"id": "3101102583",
+"category": "Другие вселенные",
+"note": "Halo: Campaign Commander, бета наземных сражений.",
+"needs": "",
+"title": "Halo: Campaign Commander LAND SKIRMISH BETA",
+"size_gb": 2.8
+},
+{
+"id": "1126165026",
+"category": "Другие вселенные",
+"note": "Halo: Covenant at War, старый мод только для космических сражений.",
+"needs": "",
+"title": "Covenant at War V1.2 [OLD]",
+"size_gb": 1.0
+},
+{
+"id": "3022918885",
+"category": "Другие вселенные",
+"note": "Mass Effect at War: Continued.",
+"needs": "",
+"title": "Mass Effect at War: Continued",
+"size_gb": 5.8
+},
+{
+"id": "1127805040",
+"category": "Другие вселенные",
+"note": "Star Trek Alliance: полная переделка во вселенную «Звёздного пути». Обновлялся в августе 2026 года.",
+"needs": "",
+"title": "Star Trek Alliance by Nomada_Firefox",
+"size_gb": 6.2
+},
+{
+"id": "1426753815",
+"category": "Другие вселенные",
+"note": "Battlestar Galactica: War of the Colonies. Запускается не номером мода, а параметром Modpath, как написано на его странице.",
+"needs": "",
+"title": "BSG: War of the Colonies",
+"size_gb": 6.8
+},
+{
+"id": "1302385004",
+"category": "Другие вселенные",
+"note": "Warhammer 40 000: Fire in the Sky, сабмод Purification Continues. Давно не обновлялся.",
+"needs": "",
+"title": "Fire In the Sky - WH40K mod, Purification Continues Submod (update soon).",
+"size_gb": 0.8
+},
+{
+"id": "1127709864",
+"category": "Другие вселенные",
+"note": "SciFi At War: фракции из «Звёздных врат», «Звёздного пути», Battlestar Galactica, «Звёздных войн», Halo и «Звёздного десанта». Очень старый, автор не обещает, что всё работает.",
+"needs": "",
+"title": "SciFi At War - The Original",
+"size_gb": 3.3
+},
+{
+"id": "1633363360",
+"category": "Другие вселенные",
+"note": "SciFi At War Amped: то же с увеличенным лимитом войск и стартовыми ресурсами.",
+"needs": "",
+"title": "Sci-Fi At War Amped",
+"size_gb": 3.3
+},
+{
+"id": "3690274239",
+"category": "Другие вселенные",
+"note": "Eusan At War: вселенная хоррор-игры Signalis, в разработке.",
+"needs": "",
+"title": "Eusan At War: Signalis Mod",
+"size_gb": 1.3
+},
+{
+"id": "1129969033",
+"category": "Другие вселенные",
+"note": "Galaxy of the Dead: нежить в «Звёздных войнах», зомби-фракция в галактическом завоевании.",
+"needs": "",
+"title": "Galaxy of the Dead",
+"size_gb": 0.2
+},
+{
+"id": "1276917581",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Увеличенный лимит войск для обычной игры.",
+"needs": "",
+"title": "Unit Cap Mod",
+"size_gb": 0.0
+},
+{
+"id": "1387821023",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Бесконечный лимит войск для «Сил коррупции».",
+"needs": "",
+"title": "[FOC] Infinite Unit Cap",
+"size_gb": 0.0
+},
+{
+"id": "1338717200",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "1 Credit 1 Second Core: ускоренная экономика.",
+"needs": "",
+"title": "1 Credit 1 Second Core",
+"size_gb": 0.0
+},
+{
+"id": "1332872024",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "1 Credit 1 Second.",
+"needs": "",
+"title": "1 Credit 1 Second",
+"size_gb": 0.0
+},
+{
+"id": "3661482670",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Включает встроенные читы модов EaWX (кредиты, отключение противника и другое) в дополнительных настройках.",
+"needs": "Thrawn's Revenge, Fall of the Republic или Revan's Revenge",
+"title": "EaWX: Enable Cheats",
+"size_gb": 0.0
+},
+{
+"id": "3030112611",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Бесконечный лимит войск для Thrawn's Revenge 3.5.",
+"needs": "Thrawn's Revenge",
+"title": "Thrawn's Revenge 3.5 Infinite Unit Cap",
+"size_gb": 0.0
+},
+{
+"id": "2514038678",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Бесконечный лимит войск для Fall of the Republic 1.5.",
+"needs": "Fall of the Republic",
+"title": "Infinite Unit Cap for Fall of the Republic (1.5)",
+"size_gb": 0.0
+},
+{
+"id": "2338236635",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Лимит войск 300 для Fall of the Republic 1.5.",
+"needs": "Fall of the Republic",
+"title": "Fall of the Republic 1.5: 300 Pop Cap",
+"size_gb": 0.0
+},
+{
+"id": "2772963099",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Бесконечный лимит войск для Remake.",
+"needs": "Remake 4.0",
+"title": "Infinite Unit Cap for Empire at War Remake",
+"size_gb": 0.0
+},
+{
+"id": "3735033087",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Читерская сложность, по словам автора работает с любым модом.",
+"needs": "",
+"title": "Difficulty cheat (FOR EVERY MOD)",
+"size_gb": 0.0
+},
+{
+"id": "3595388538",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Богатый старт для Империи: Корусант даёт 10 000 кредитов в день.",
+"needs": "",
+"title": "Rich Start Mod (Imperial Coruscant)",
+"size_gb": 0.0
+},
+{
+"id": "3624611887",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Больше войск для Thrawn's Revenge 3.5: 400 в космосе, 20 на земле.",
+"needs": "Thrawn's Revenge",
+"title": "TR Increased unit cap 3.5",
+"size_gb": 0.0
+},
+{
+"id": "3706266282",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "До 750 единиц в космосе для Thrawn's Revenge 3.5.1.",
+"needs": "Thrawn's Revenge",
+"title": "EaWX: Thrawn's Revenge 3.5.1 750 pop cap",
+"size_gb": 0.0
+},
+{
+"id": "3822109226",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Больше базового дохода для Thrawn's Revenge.",
+"needs": "Thrawn's Revenge",
+"title": "Thrawn's Revenge: Increased base income Sub-mod (3.5)",
+"size_gb": 0.0
+},
+{
+"id": "3656266176",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Бесконечное влияние для игрока в Thrawn's Revenge.",
+"needs": "Thrawn's Revenge",
+"title": "[TR 3.5] Blue's Unlimited Influence",
+"size_gb": 0.0
+},
+{
+"id": "3601540254",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Больше войск для Fall of the Republic: 400 в космосе, 20 на земле.",
+"needs": "Fall of the Republic",
+"title": "Fall of the Republic Increased Unit Cap",
+"size_gb": 0.0
+},
+{
+"id": "3605401299",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Больше войск для Awakening of the Clone Wars.",
+"needs": "Awakening of the Clone Wars",
+"title": "AotCW Increased unit cap",
+"size_gb": 0.0
+},
+{
+"id": "3605881201",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Больше войск для Revan's Revenge.",
+"needs": "Revan's Revenge",
+"title": "Revan's Revenge 0.5 Increased Unit Cap",
+"size_gb": 0.0
+},
+{
+"id": "3822249104",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "Больше базового дохода для Republic at War.",
+"needs": "Republic at War",
+"title": "Republic at War: Increased base income Sub-mod (1.5.5)",
+"size_gb": 0.0
+},
+{
+"id": "3725794677",
+"category": "Лимиты войск, экономика и читы: для тренировки",
+"note": "До 350 единиц в космосе для Remake 5.0.",
+"needs": "Remake 5.0",
+"title": "Remake 5.0 Space Unit Cap Increase",
+"size_gb": 0.0
+}
+]

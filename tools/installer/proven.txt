@@ -1,0 +1,4 @@
+# corruption\StarWarsG.exe (SHA-256) and the version of each game build the mod was proven on,
+# oldest first. make_release.ps1 puts this file into the release; the installer says so when the
+# player's exe is another one. Add a line after each checked game update.
+07daeeaec9d1e751383b1db3f5847b6c66f68785440a6c52c87b85f723d018a4 1.121.13.7360

@@ -1,0 +1,32 @@
+# Only what is ours to publish: everything else in this folder stays local (game files, downloads,
+# dumps, research extracts, language sets, build output).
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/NOTEBOOK.md
+!/CLAUDE.md
+!/AGENTS.md
+!/build.ps1
+!/deploy.ps1
+!/make_release.ps1
+!/notes/
+!/src/
+!/lib/
+!/tools/
+!/vendor/
+# Build output
+/src/launcher/bin/
+/src/launcher/obj/
+__pycache__/
+*.pyc
+*.obj
+# Microsoft's DIA library and the tool built with it: not ours to share (tools/pdbtypes/build.cmd)
+/tools/pdbtypes/*.dll
+/tools/pdbtypes/*.exe
+# Third-party: the files the build needs, not their archives and project files
+/vendor/ual-9.7.4-x64/*.zip
+/vendor/minhook/.git*
+/vendor/minhook/build/
+/vendor/minhook/cmake/
+/vendor/minhook/dll_resources/

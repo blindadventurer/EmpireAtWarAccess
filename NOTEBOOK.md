@@ -29,7 +29,7 @@
   6 background driving: dev mode exists, not rechecked.
 - Release 0.1.0 (2026-12-23): mod and launcher in English and Russian, installer, README, package
   built and installed in the game; the player played it 2026-12-23, three faults fixed after it
-  (notes/test-log.md); waits for the player's word to publish: notes/release.md.
+  (notes/test-log.md); published on GitHub 2026-12-23 as v0.1.0: notes/release.md.
 - Shared core for Empire at War + Forces of Corruption (the player's choice 2026-11-29, like
   Middle-earth Access): IN PROGRESS.
   - Details (done, next, field offsets): notes/shared-core.md.

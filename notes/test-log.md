@@ -2,6 +2,7 @@
 
 Moved word for word from NOTEBOOK.md on 2026-12-16; the dates in the lines are when each was written. The summary and the index of notes are in NOTEBOOK.md.
 
+- 2026-12-23 Claude, no game start: release v0.1.0 published; installer tests all pass, GitHub included; log collecting on the real game 0.7 s.
 - 2026-12-23 00:51-01:37 player, release 0.1.0 from the launcher: Remake 5.0 (two land skirmishes, Galactic
   Conquest) and UFCP (Galactic Conquest, space battles), 46 minutes, no crash, no error line, every
   line spoken through NVDA. Worked: start phrase, menus, [Re] map filter, scanner, orders, F2, F3, F4.

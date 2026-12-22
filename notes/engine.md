@@ -105,7 +105,7 @@ Moved word for word from NOTEBOOK.md on 2026-12-16; the dates in the lines are w
 ## Names in Ghidra (2026-12-23)
 
 - research/ghidra-symbols.json (local, research/ is not published) is the source of the proven names:
-  135 functions, 52 structs, 27 globals of the FoC exe (build 15987880), each with its notes file in
+  137 functions, 52 structs, 27 globals of the FoC exe (build 15987880), each with its notes file in
   the comment. A new proven fact goes there the same session, then ghx_apply_symbols on the program
   /StarWarsG_FoC.exe-4327b8 (Ghidra project "empire access"), then `ghx.py names
   research/ghidra-names.json` for Frida.

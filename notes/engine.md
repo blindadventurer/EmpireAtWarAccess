@@ -101,3 +101,22 @@ Moved word for word from NOTEBOOK.md on 2026-12-16; the dates in the lines are w
   Tooltip_Show_*, Handle_Keydown), SpeechEventManagerClass
   (Get_Playing_Speech_Event_Localized_Text_ID: subtitles of the voiced advisor),
   GalacticModeClass::Is_Paused, KeyboardClass.
+
+## Names in Ghidra (2026-12-23)
+
+- research/ghidra-symbols.json (local, research/ is not published) is the source of the proven names:
+  135 functions, 52 structs, 27 globals of the FoC exe (build 15987880), each with its notes file in
+  the comment. A new proven fact goes there the same session, then ghx_apply_symbols on the program
+  /StarWarsG_FoC.exe-4327b8 (Ghidra project "empire access"), then `ghx.py names
+  research/ghidra-names.json` for Frida.
+- Names: ClassWithoutTheWordClass_Method after the debug PDB; structs have the game's class names.
+- How checked: every address is a function start in Ghidra; the code was read in the decompiler and
+  matched to the PDB name; 16 functions read again after applying; a fresh export
+  has every entry of the file unchanged (Ghidra only adds its own types to labels left untyped).
+- Offsets: classes built on RefCountClass (GameObjectClass, GameObjectTypeClass, PlayerClass, ability
+  data, text crawl) = debug PDB minus 0x40; events minus 0x48; the command bar, menu gadgets, modes,
+  story and corruption structs = the debug offsets.
+- Found on the way: +294BC0 is Get_Player_By_ID (FoCAPI calls it By_Index); +326A30 is
+  Check_Special_Land_Tactical_Map; +398670 Has_Ground_Activated_Abilities; +3A00B0
+  On_Deployed_To_Planet. The debug name of +316260 (reinforcement panel) is not confirmed.
+- Left out as not proven: the order of the corruption type numbers (+86D1A8) and all of EaW's table.

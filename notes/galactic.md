@@ -19,7 +19,8 @@ Moved word for word from NOTEBOOK.md on 2026-12-16; the dates in the lines are w
   element as mode+0x158 in battles); on the galactic map of the Zann campaign that vector stays
   empty: the goals are only in the holocron (Tab) and in "TASK:" tutorial lines.
 - Planet ability drop (release, Ghidra 2026-11-29): drop handler +3D2900; can-use check
-  +398670(unit, planet) (unit +0x100 behaviour list, ability kind 6); a team (+0x337 != -1) is
+  +398670(unit, planet) (unit +0x100 behaviour list, ability kind 6); a unit that carries others
+  (+0x337 != -1: the TRANSPORT behavior, not the team one, which is +0x348; PDB, 2026-12-23) is
   checked through its members (+397BF0: unit+0xC8 -> +8 vector); story veto +326A30(mode+0xA0,
   unit, planet, 0); event: operator new +769C58(0x158), SpecialAbilityEventClass ctor +4B4210,
   +4B5320 sets kind 1 / planet id +0x13C / unit id +0x140, outgoing queue add +3B01F0(&+B2ED18,
@@ -28,7 +29,7 @@ Moved word for word from NOTEBOOK.md on 2026-12-16; the dates in the lines are w
   Saboteur_Galactic_Stealth, _Galactic_Sabotage, _Corruption (CorruptionAbilityClass, Apply_Effect
   +52B160: human -> dialog, AI -> random pick), _Limited_Spy, _Remote_Bomb_Attack.
 - Black market (release, Ghidra 2026-11-29): Activate_Black_Market_Dialog +3C6680; CommandBar
-  +0x28E8 vector of 0x10-byte entries (+0 BlackMarketItemClass*, +8 int, +0xC bool), +0x2908 the
+  +0x28E8 vector of 0x10-byte entries (+0 BlackMarketItemClass*, +8 price float, +0xC already owned), +0x2908 the
   unit while open; Buy_Black_Market_Ability +3CAF30(CB, index); close +3D24B0(CB). Slice dialog
   (tech slicing) next to it: +0x28C0 vector, +0x28E0 unit, choose +3E4450.
 - Corruption requirements (release, Ghidra + live 2026-11-29): +523780 credits, +5237B0

@@ -23,8 +23,10 @@
 
 - Session checks 2026-12-23: 1 installed and loads: installed (release 0.1.0), start not yet tried;
   2 hot reload and dev server: exist (dev builds, deploy.ps1); 3 no spoilers: not rechecked;
-  4 Ghidra: research/ghidra-symbols.json is MISSING, the proven names must be moved there (task to
-  offer); 5 English: done 2026-12-23; 6 background driving: dev mode exists, not rechecked.
+  4 Ghidra: done 2026-12-23: classes named (RTTI), research/ghidra-symbols.json holds the proven
+  names (135 functions, 52 structs, 27 globals), applied and spot-checked, ghidra-names.json
+  refreshed (notes/engine.md, "Names in Ghidra"); 5 English: done 2026-12-23;
+  6 background driving: dev mode exists, not rechecked.
 - Release 0.1.0 (2026-12-23): mod and launcher in English and Russian, installer, README, package
   built and installed in the game; waits for the player's test, then publishing: notes/release.md.
 - Shared core for Empire at War + Forces of Corruption (the player's choice 2026-11-29, like
@@ -190,7 +192,7 @@ To undo: tools\language.ps1 en (game closed). Planned: corruption\Mods\UFCP_RU (
 Read the notes file of a feature before working on it; search all of notes/ before calling something unknown.
 
 - notes/shared-core.md: the shared core for EaW + FoC: gameaddr tables per exe, EaW RVAs ported, the field-offset step.
-- notes/engine.md: mod layout (loader, core, Lua addresses, build), injection proof, game thread, Lua states and wrappers, game text, RTTI, hot reload, dev mode, computer use, static recon of the exe and the PDB.
+- notes/engine.md: mod layout (loader, core, Lua addresses, build), injection proof, game thread, Lua states and wrappers, game text, RTTI, hot reload, dev mode, computer use, static recon of the exe and the PDB, names in Ghidra.
 - notes/resources.md: debug kit and PDB, FoCAPI, AlamoEngine-Tools, OpenEAW and other references, game data extraction, the search for existing access work.
 - notes/mods.md: big Workshop mods and the chosen ones, UFCP, Remake 4.0/5.0, story and Vader in mods, Galactic Active Pause, and how the access mod handles Remake maps, heroes, victory points and repeated screen text.
 - notes/language.md: the 1C Russian localization (installed), UFCP's Russian text, Russian translations on the Workshop, the game's languages.

@@ -12,7 +12,8 @@ Moved word for word from NOTEBOOK.md on 2026-12-16; the dates in the lines are w
   Lua Select_Object did NOT make the command bar take a factory. GameObjectWrapper +0x60 =
   GameObjectClass*.
 - Orders and status (2026-11-29, see the header of src\core\orders.cpp): unit cap functions
-  max +2AC5C0, current +2ABA70, weakened +17D070 (GameObjectManager = active mode +0x18) read
+  max +2AC5C0, current +2ABA70, weakened +17D070 (only returns 0 in
+  this build, a body shared by many functions; Ghidra 2026-12-23) (GameObjectManager = active mode +0x18) read
   9 / 5 / 0 live; MoveToPositionEvent (0x60, ctor +3ACEE0, Init +3AD330, flags 4 move, 5
   attack-move, +8 queued) moves the selection (TheGamePlayUI +0x50 = selection count); screen
   centre to ground +3BB2D0 (land) read (2282, 3269). Attack notifications: LandModeClass /

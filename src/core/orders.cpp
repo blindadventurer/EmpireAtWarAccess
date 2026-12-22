@@ -39,6 +39,7 @@
 #include "orders.h"
 #include "scanner.h"
 #include "memtools.h"
+#include "menu.h"
 #include "text.h"
 #include "../log.h"
 #include "../memory.h"
@@ -88,6 +89,10 @@ DWORD WINAPI CineWatch(void*) {
     int last = CinematicMode();
     g_selLast = GameSelectionFirst();
     int pumpTick = 0;
+    // The cinematic camera is spoken a second after it starts, and only outside menus: the live
+    // battle behind the main menu runs in it too, and that line cut off the first menu item.
+    DWORD cineSince = 0;
+    bool cineSaid = false;
     while (g_cineRun) {
         Sleep(150);
         SubtitlesTick();
@@ -102,15 +107,27 @@ DWORD WINAPI CineWatch(void*) {
             if (sel) g_selTick = GetTickCount();
         }
         int m = CinematicMode();
+        if (m == 3 && m == last && cineSince && GetTickCount() - cineSince >= 1000) {
+            cineSince = 0;
+            bool menu = true;
+            RunOnGameThread([&] { menu = MenuIsOpen(); }, 3000);
+            if (!menu && g_cineRun) {
+                cineSaid = true;
+                Say(T(P::CinematicCameraOnSpaceAnotherView));
+            }
+        }
         if (m == last) continue;
         wchar_t b[64];
         swprintf_s(b, L"cinematic mode %d -> %d", last, m);
         LogLine(b);
-        if (m == 3) Say(T(P::CinematicCameraOnSpaceAnotherView));
+        bool wasSaid = cineSaid;
+        cineSaid = false;
+        cineSince = m == 3 ? GetTickCount() : 0;
+        if (m == 3) {}  // above, a second later
         else if (m == 2) Say(T(P::UnitPreviewEscapeTurnOff));
         else if (m == 4) Say(T(P::CutsceneEscapeSkip));
         else if (m == 1) Say(T(P::Cutscene));
-        else if (m == 0 && last == 3) Say(T(P::CinematicCameraOff));
+        else if (m == 0 && last == 3) { if (wasSaid) Say(T(P::CinematicCameraOff)); }
         else if (m == 0 && last == 2) Say(T(P::UnitPreviewOff));
         else if (m == 0) Say(T(P::CutsceneOver));
         last = m;

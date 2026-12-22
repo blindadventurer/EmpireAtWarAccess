@@ -53,7 +53,8 @@ Moved word for word from NOTEBOOK.md on 2026-12-16; the dates in the lines are w
   unit description can be heard) (the next key goes to the game),
   so the arrows move the camera again (the player, 2026-11-29: arrows did not always move it).
 - Cinematic camera (Space, the game's): the mod speaks "Кинокамера включена / выключена" (also
-  unit preview and cutscenes); [ says it when on; Shift+End, Backspace and Ctrl+Home turn it off
+  unit preview and cutscenes; since 2026-12-23 a second after it starts and not over a menu, since the
+  battle behind the main menu runs in it too and cut off the first menu item); [ says it when on; Shift+End, Backspace and Ctrl+Home turn it off
   first with the game's End_Cinematic_Mode (Shift+End then asks to aim and repeat). While it is
   on the cinematic drives the camera, so the arrows do nothing: the likely cause of "arrows do not
   always move the camera". Escape turns it off; Space only switches to the next shot.

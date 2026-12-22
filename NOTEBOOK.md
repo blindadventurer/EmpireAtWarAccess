@@ -21,14 +21,15 @@
 
 ## Stages
 
-- Session checks 2026-12-23: 1 installed and loads: installed (release 0.1.0), start not yet tried;
+- Session checks 2026-12-23: 1 installed and loads: release 0.1.0 started from the launcher 00:51, works;
   2 hot reload and dev server: exist (dev builds, deploy.ps1); 3 no spoilers: not rechecked;
   4 Ghidra: done 2026-12-23: classes named (RTTI), research/ghidra-symbols.json holds the proven
-  names (135 functions, 52 structs, 27 globals), applied and spot-checked, ghidra-names.json
+  names (137 functions, 52 structs, 27 globals), applied and spot-checked, ghidra-names.json
   refreshed (notes/engine.md, "Names in Ghidra"); 5 English: done 2026-12-23;
   6 background driving: dev mode exists, not rechecked.
 - Release 0.1.0 (2026-12-23): mod and launcher in English and Russian, installer, README, package
-  built and installed in the game; waits for the player's test, then publishing: notes/release.md.
+  built and installed in the game; the player played it 2026-12-23, three faults fixed after it
+  (notes/test-log.md); waits for the player's word to publish: notes/release.md.
 - Shared core for Empire at War + Forces of Corruption (the player's choice 2026-11-29, like
   Middle-earth Access): IN PROGRESS.
   - Details (done, next, field offsets): notes/shared-core.md.
@@ -136,8 +137,8 @@ To undo: tools\language.ps1 en (game closed). Planned: corruption\Mods\UFCP_RU (
 - Pitfalls of one feature are in its notes file.
 
 ## Open questions
-- 2026-12-23, to test in the release build: the start phrase, menus, a skirmish (scanner, F2, F3),
-  the launcher from its new shortcut, English speech for a minute.
+- 2026-12-23, to hear in the fixed release build: in Remake's Galactic Conquest F2 orders say "в
+  производстве"; no "Кинокамера включена" over menus; whole credits. English speech for a minute.
 - NEXT SESSION (2026-11-30, to test in game): Remake 5.0 [Re]Arena: Mos Eisley as Empire, the hero recruitment zone in the scanner and Vader in its F2 list;
   the map list hiding maps without [Re]; victory-point milestones and the score on X (a [Re]Conquest map);
   no raw TEXT_ keys or loading-screen placeholders; FotR wave lines not repeating;

@@ -30,7 +30,8 @@ Moved word for word from NOTEBOOK.md on 2026-12-16; the dates in the lines are w
   and time, tactical prerequisites type +0xA18/+0xA20); no credits. The menu marks the rest
   "недоступно" and puts them last; Enter refuses them. Credits: PlayerClass +0x70 (float). After
   an order the mod waits 0.7 s and says "в производстве" only if the credits dropped by at least
-  half the cost, else "игра не начала производство". Proven on the Rebel Command Center: C-3PO
+  half the cost, else "игра не начала производство" (since 2026-12-23 also when the count in
+  production rose: "Pay_As_You_Go" below). Proven on the Rebel Command Center: C-3PO
   and R2-D2, Kyle Katarn, Technology Level 2 available; Han Solo, Obi-Wan, Luke, Yoda, Garm Bel
   Iblis, Technology Level 3 not. Begin_Production +496A20 takes the credits and plays the type's
   "build started" speech on success.
@@ -85,3 +86,11 @@ Moved word for word from NOTEBOOK.md on 2026-12-16; the dates in the lines are w
   element list head +0x48, size +0x50; node next +0, key +0x10, ids array +0x20, count +0x28;
   landed = 0x3FFFFF. Read live for player 1: TIE mauler, AT-ST x2, Stormtroopers, Veers, Boba
   Fett (6). F3 and the status key use it; landing from it NOT yet seen.
+- Pay_As_You_Go (2026-12-23, the player's Remake 5.0 log and its Gameconstants.xml): true there, false
+  in UFCP: the game takes the cost little by little while it builds (about 90 credits per 0.5 s with
+  several orders), so the credits check called every order of the Remake galaxy a failure (26 false
+  "игра не начала производство", while the starbase then answered "сейчас нельзя" and the credits fell).
+  VerifyOrder now also compares +281AC0 before and after the order: in the galaxy it adds up both
+  queues of every planet of the player (+401AC0: object +0xD0 data pack, arrays +0x10/+0x18 and
+  +0x28/+0x30, entry type at +8), in a battle the player's queue (+4975B0) (read in Ghidra). Not yet
+  heard in the game. The log line "build: verify" gives both counts. GameConstants field +0x320 (tag table).

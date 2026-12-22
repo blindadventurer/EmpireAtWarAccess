@@ -357,7 +357,7 @@ void PlanetDetails(bool full) {
                 std::string mode, credits;
                 void* L = LuaGameState(mode);
                 if (L && LuaRunIn(L, "Find_Player('local').Get_Credits()", credits))
-                    s += T(P::Credits) + Widen(credits.c_str());
+                    s += T(P::Credits) + std::to_wstring((int)atof(credits.c_str()));  // a fraction in Remake
             }
             Say(s);
             return;
@@ -570,15 +570,28 @@ std::wstring ItemLine(const BuildItem& it) {
 // compares the cost with, release +496A20).
 float Credits() { return Rd<float>(LocalPlayer() + 0x70); }
 
-// After an order, the game itself tells whether it started: it takes the credits when the event
-// runs (a frame or two later). The mod waits and says what happened instead of assuming.
-void VerifyOrder(const std::wstring& name, float before, float cost) {
+// How many of a type the player is producing now, on every planet or in this battle (the game's
+// own count, reads only). Game thread.
+int InProductionNow(uintptr_t type) {
+    typedef int (*CountFn)(uintptr_t, uintptr_t, char);
+    uintptr_t player = LocalPlayer();
+    if (!player || !type || !Rd<uintptr_t>(A(G->activeMode))) return 0;  // the count reads the active mode
+    return ((CountFn)A(G->countInProduction))(player, type, 0);
+}
+
+// After an order, the game itself tells whether it started, when the event has run (a frame or two
+// later): it takes the credits at once, or with Pay_As_You_Go (GameConstants; Remake 5.0) little by
+// little while it builds, and then only the count in production shows it. The mod waits and says
+// what happened instead of assuming. producing: InProductionNow before the order.
+void VerifyOrder(const std::wstring& name, uintptr_t type, int producing, float before, float cost) {
     struct Check {
         std::wstring name;
+        uintptr_t type;
+        int producing;
         float before, cost;
         double t0;
     };
-    Check* c = new Check{name, before, cost, GameTime()};
+    Check* c = new Check{name, type, producing, before, cost, GameTime()};
     HANDLE t = CreateThread(nullptr, 0, [](LPVOID p) -> DWORD {
         Check* c = (Check*)p;
         if (!WaitGameTime(c->t0, 0.5, 8000)) {
@@ -589,12 +602,14 @@ void VerifyOrder(const std::wstring& name, float before, float cost) {
         RunOnGameThread([c] {
             float now = Credits();
             float need = c->cost > 0 ? c->cost * 0.5f : 1.0f;
-            if (c->before - now >= need)
+            int producing = InProductionNow(c->type);
+            if (c->before - now >= need || producing > c->producing)
                 Say(c->name + T(P::InProduction));
             else
                 Say(c->name + T(P::TheGameDidNotStartProduction));
             LogLine(L"build: verify " + c->name + L" credits " + std::to_wstring((int)c->before) + L" -> " +
-                    std::to_wstring((int)now));
+                    std::to_wstring((int)now) + L", in production " + std::to_wstring(c->producing) + L" -> " +
+                    std::to_wstring(producing));
         });
         delete c;
         return 0;
@@ -738,6 +753,7 @@ void OrderOnPad(const BuildItem& it) {
         Say(it.name + T(P::NotEnoughCreditsNeeds) + it.cost + T(P::YouHave) + std::to_wstring((int)credits));
         return;
     }
+    int producing = InProductionNow(it.type);
     typedef void (*RequestFn)(uintptr_t, uintptr_t, uintptr_t, int);
     ((RequestFn)A(G->requestBuild))(behavior, pad, it.type, playerId);
     LogLine(L"build: pad order " + it.name + L" on pad " + std::to_wstring(Rd<int>(pad + 0x50)));
@@ -745,7 +761,7 @@ void OrderOnPad(const BuildItem& it) {
     // One structure per pad: the menu closes with the order (the player, 2026-11-29).
     CloseBuild(false);
     Say(T(P::OrderingOnThePad) + it.name + T(P::BuildMenuClosed2));
-    VerifyOrder(it.name, credits, cost);
+    VerifyOrder(it.name, it.type, producing, credits, cost);
 }
 
 void OrderItem() {
@@ -775,11 +791,12 @@ void OrderItem() {
         Say(it.name + T(P::NotEnoughCreditsNeeds) + it.cost + T(P::YouHave) + std::to_wstring((int)before));
         return;
     }
+    int producing = InProductionNow(it.type);
     typedef void (*Fn)(uintptr_t, int);
     ((Fn)A(g_buildTactical ? G->buildTactical : G->buildItem))(CB(), it.index);
     LogLine(L"build: ordered " + it.name + L" (type index " + std::to_wstring(it.index) + L")");
     Say(T(P::Ordering) + it.name);
-    VerifyOrder(it.name, before, cost);
+    VerifyOrder(it.name, it.type, producing, before, cost);
 }
 
 // Sends own forces to a planet with the game's own story commands (Lua, as the campaign scripts do

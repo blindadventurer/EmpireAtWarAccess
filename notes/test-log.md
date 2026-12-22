@@ -2,6 +2,13 @@
 
 Moved word for word from NOTEBOOK.md on 2026-12-16; the dates in the lines are when each was written. The summary and the index of notes are in NOTEBOOK.md.
 
+- 2026-12-23 00:51-01:37 player, release 0.1.0 from the launcher: Remake 5.0 (two land skirmishes, Galactic
+  Conquest) and UFCP (Galactic Conquest, space battles), 46 minutes, no crash, no error line, every
+  line spoken through NVDA. Worked: start phrase, menus, [Re] map filter, scanner, orders, F2, F3, F4.
+  Found: every galactic order in Remake said "игра не начала производство" (false, notes/production.md);
+  the cinematic camera line cut off the first menu item; credits spoken with a fraction in Remake.
+  Fixed and installed the same day, not yet heard. Left: a campaign named "___// The Old World \\___" and
+  the unnamed "game type list" are read raw. Game in Russian: English speech not heard yet.
 - 2026-12-23 Claude, no game start: installer on game copies (all checks pass but the GitHub one), release 0.1.0 installed in the game, launcher window read by --uidump. The game itself not started yet.
 - 2026-11-30 03:28 player: Remake 5.0 skirmish, Land, map "(7) [Re]Conquest: Temple Run", Empire vs AI: menus, build lists, scanner and orders worked;
   "slightly strange". Log: raw keys TEXT_MAIN_MENU / TEXT_SINGLE_PLAYER_GAMES_MENU_TITLE spoken as titles;
